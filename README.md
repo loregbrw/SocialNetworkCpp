@@ -45,3 +45,7 @@ g++ -g main.cpp src/*.cpp -I include/ -o aps2
 ### Execução
 
 Executar o `aps2.exe`.
+
+## Repositório do Github
+
+https://github.com/loregbrw/SocialNetworkCpp
